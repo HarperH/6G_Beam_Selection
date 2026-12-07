@@ -1,0 +1,14 @@
+{
+  "optimism_margin_db": 4.1079866231045745,
+  "expiry_s": 0.16,
+  "validation_top3_within3db_by_age": [
+    0.9322344322344323,
+    0.9423076923076923,
+    0.9322344322344323,
+    0.9322344322344323,
+    0.9212454212454212
+  ],
+  "note": "Empirical heuristics on validation routes; no formal guarantee",
+  "training_examples": 26952,
+  "fit_seconds": 8.802776021999307
+}

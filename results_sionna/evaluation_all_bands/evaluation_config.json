@@ -1,0 +1,122 @@
+{
+  "position_noise": 0.1,
+  "velocity_noise": 0.1,
+  "measurement_noise": 0.8,
+  "outage_threshold": 10.0,
+  "check_ms": 40.0,
+  "delays_s": [
+    0.0,
+    0.02,
+    0.04,
+    0.08,
+    0.16
+  ],
+  "trees": 60,
+  "max_depth": 16,
+  "min_samples_leaf": 4,
+  "source_sha256": "ca0c55e148542d3892c4f9231bd4fa3d336b2310f473fafba314587af797cbda",
+  "dataset_config": {
+    "format_version": 1,
+    "frequencies_ghz": [
+      1.0,
+      3.5,
+      12.0,
+      28.0,
+      39.0
+    ],
+    "counts": {
+      "train": 6,
+      "validation": 2,
+      "test": 4
+    },
+    "dt_s": 0.02,
+    "fixed_duration_s": 2.0,
+    "samples": 10000,
+    "frequency_points": 64,
+    "layout": "asymmetric",
+    "max_frames": null,
+    "state_columns": [
+      "rx_x",
+      "rx_y",
+      "rx_vx",
+      "rx_vy",
+      "obstacle_x",
+      "obstacle_y",
+      "obstacle_vx",
+      "obstacle_vy"
+    ],
+    "split_seeds": {
+      "train": 41000,
+      "validation": 52000,
+      "test": 63000
+    },
+    "source_hash": "9c11bfe2e87e1e47b1730ca828a31c97da71b6b7a1068931b20627c42ec77daf",
+    "synthetic_array": false,
+    "diffraction": true,
+    "refraction": false,
+    "max_depth": 2,
+    "tx_power_dbm": 10.0,
+    "bandwidth_hz": 100000000.0,
+    "noise_figure_db": 7.0,
+    "noise_dbm": -87.0,
+    "receive_speeds_mps": {
+      "fixed": 0.0,
+      "pedestrian": 1.34112,
+      "vehicle_stress": 26.8224
+    },
+    "beam_angles_deg": [
+      -70.0,
+      -63.91304347826087,
+      -57.826086956521735,
+      -51.73913043478261,
+      -45.65217391304348,
+      -39.565217391304344,
+      -33.47826086956522,
+      -27.391304347826086,
+      -21.304347826086953,
+      -15.21739130434782,
+      -9.130434782608688,
+      -3.0434782608695627,
+      3.0434782608695627,
+      9.130434782608702,
+      15.217391304347828,
+      21.304347826086968,
+      27.391304347826093,
+      33.47826086956522,
+      39.56521739130436,
+      45.652173913043484,
+      51.73913043478262,
+      57.82608695652175,
+      63.913043478260875,
+      70.0
+    ],
+    "versions": {
+      "sionna-rt": "1.2.1",
+      "mitsuba": "3.7.1",
+      "drjit": "1.2.0"
+    },
+    "notes": [
+      "Generic uncalibrated warehouse, opaque metal box obstacles, no roof",
+      "Explicit antenna tracing; specular reflection and UTD diffraction",
+      "64 frequency samples by default, not a full NR waveform",
+      "No transmitter interference, packet stack, or Doppler waveform impairment",
+      "Full beam gains are ground truth; online policies must count all requested probes",
+      "Static/moving obstacle conditions and bands are paired by route seed",
+      "Different splits use disjoint seeds; scenario variants are not independent routes",
+      "Five bands compare fixed antenna count and wavelength spacing, not fixed aperture",
+      "Small default route counts support an initial class-project study, not deployment claims"
+    ]
+  },
+  "notes": [
+    "SNR-threshold outage proxy; no packet/BLER simulation",
+    "Full beam gains are hidden from policy except charged probes",
+    "Common initial full sweep costs 24 probes for every deployable policy",
+    "Radio probes are current; environmental state is noisy and delayed",
+    "Probes modeled within decision epoch; no pilot airtime or feedback latency simulation",
+    "Model forecasts end of hold; predictor utility uses current measured and forecast SNR",
+    "Adaptive policy uses validation heuristics, not a formal reliability guarantee",
+    "Per-sample oracle is an ideal bound, not a zero-cost deployable controller",
+    "Resource count does not establish congested-network throughput or energy savings",
+    "Confidence intervals are across route seeds within each condition; small test set"
+  ]
+}
