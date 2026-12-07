@@ -1,0 +1,133 @@
+Training 1 GHz predictor on 36 training trajectories...
+  26952 examples; validation margin 1.67 dB; expiry 160 ms
+Evaluating 1/24: fixed, stationary, route 0
+Evaluating 2/24: fixed, moving, route 0
+Evaluating 3/24: pedestrian, stationary, route 0
+Evaluating 4/24: pedestrian, moving, route 0
+Evaluating 5/24: vehicle_stress, stationary, route 0
+Evaluating 6/24: vehicle_stress, moving, route 0
+Evaluating 7/24: fixed, stationary, route 1
+Evaluating 8/24: fixed, moving, route 1
+Evaluating 9/24: pedestrian, stationary, route 1
+Evaluating 10/24: pedestrian, moving, route 1
+Evaluating 11/24: vehicle_stress, stationary, route 1
+Evaluating 12/24: vehicle_stress, moving, route 1
+Evaluating 13/24: fixed, stationary, route 2
+Evaluating 14/24: fixed, moving, route 2
+Evaluating 15/24: pedestrian, stationary, route 2
+Evaluating 16/24: pedestrian, moving, route 2
+Evaluating 17/24: vehicle_stress, stationary, route 2
+Evaluating 18/24: vehicle_stress, moving, route 2
+Evaluating 19/24: fixed, stationary, route 3
+Evaluating 20/24: fixed, moving, route 3
+Evaluating 21/24: pedestrian, stationary, route 3
+Evaluating 22/24: pedestrian, moving, route 3
+Evaluating 23/24: vehicle_stress, stationary, route 3
+Evaluating 24/24: vehicle_stress, moving, route 3
+Training 3.5 GHz predictor on 36 training trajectories...
+  26952 examples; validation margin 2.67 dB; expiry 80 ms
+Evaluating 1/24: fixed, stationary, route 0
+Evaluating 2/24: fixed, moving, route 0
+Evaluating 3/24: pedestrian, stationary, route 0
+Evaluating 4/24: pedestrian, moving, route 0
+Evaluating 5/24: vehicle_stress, stationary, route 0
+Evaluating 6/24: vehicle_stress, moving, route 0
+Evaluating 7/24: fixed, stationary, route 1
+Evaluating 8/24: fixed, moving, route 1
+Evaluating 9/24: pedestrian, stationary, route 1
+Evaluating 10/24: pedestrian, moving, route 1
+Evaluating 11/24: vehicle_stress, stationary, route 1
+Evaluating 12/24: vehicle_stress, moving, route 1
+Evaluating 13/24: fixed, stationary, route 2
+Evaluating 14/24: fixed, moving, route 2
+Evaluating 15/24: pedestrian, stationary, route 2
+Evaluating 16/24: pedestrian, moving, route 2
+Evaluating 17/24: vehicle_stress, stationary, route 2
+Evaluating 18/24: vehicle_stress, moving, route 2
+Evaluating 19/24: fixed, stationary, route 3
+Evaluating 20/24: fixed, moving, route 3
+Evaluating 21/24: pedestrian, stationary, route 3
+Evaluating 22/24: pedestrian, moving, route 3
+Evaluating 23/24: vehicle_stress, stationary, route 3
+Evaluating 24/24: vehicle_stress, moving, route 3
+Training 12 GHz predictor on 36 training trajectories...
+  26952 examples; validation margin 3.66 dB; expiry 160 ms
+Evaluating 1/24: fixed, stationary, route 0
+Evaluating 2/24: fixed, moving, route 0
+Evaluating 3/24: pedestrian, stationary, route 0
+Evaluating 4/24: pedestrian, moving, route 0
+Evaluating 5/24: vehicle_stress, stationary, route 0
+Evaluating 6/24: vehicle_stress, moving, route 0
+Evaluating 7/24: fixed, stationary, route 1
+Evaluating 8/24: fixed, moving, route 1
+Evaluating 9/24: pedestrian, stationary, route 1
+Evaluating 10/24: pedestrian, moving, route 1
+Evaluating 11/24: vehicle_stress, stationary, route 1
+Evaluating 12/24: vehicle_stress, moving, route 1
+Evaluating 13/24: fixed, stationary, route 2
+Evaluating 14/24: fixed, moving, route 2
+Evaluating 15/24: pedestrian, stationary, route 2
+Evaluating 16/24: pedestrian, moving, route 2
+Evaluating 17/24: vehicle_stress, stationary, route 2
+Evaluating 18/24: vehicle_stress, moving, route 2
+Evaluating 19/24: fixed, stationary, route 3
+Evaluating 20/24: fixed, moving, route 3
+Evaluating 21/24: pedestrian, stationary, route 3
+Evaluating 22/24: pedestrian, moving, route 3
+Evaluating 23/24: vehicle_stress, stationary, route 3
+Evaluating 24/24: vehicle_stress, moving, route 3
+Training 28 GHz predictor on 36 training trajectories...
+  26952 examples; validation margin 4.11 dB; expiry 160 ms
+Evaluating 1/24: fixed, stationary, route 0
+Evaluating 2/24: fixed, moving, route 0
+Evaluating 3/24: pedestrian, stationary, route 0
+Evaluating 4/24: pedestrian, moving, route 0
+Evaluating 5/24: vehicle_stress, stationary, route 0
+Evaluating 6/24: vehicle_stress, moving, route 0
+Evaluating 7/24: fixed, stationary, route 1
+Evaluating 8/24: fixed, moving, route 1
+Evaluating 9/24: pedestrian, stationary, route 1
+Evaluating 10/24: pedestrian, moving, route 1
+Evaluating 11/24: vehicle_stress, stationary, route 1
+Evaluating 12/24: vehicle_stress, moving, route 1
+Evaluating 13/24: fixed, stationary, route 2
+Evaluating 14/24: fixed, moving, route 2
+Evaluating 15/24: pedestrian, stationary, route 2
+Evaluating 16/24: pedestrian, moving, route 2
+Evaluating 17/24: vehicle_stress, stationary, route 2
+Evaluating 18/24: vehicle_stress, moving, route 2
+Evaluating 19/24: fixed, stationary, route 3
+Evaluating 20/24: fixed, moving, route 3
+Evaluating 21/24: pedestrian, stationary, route 3
+Evaluating 22/24: pedestrian, moving, route 3
+Evaluating 23/24: vehicle_stress, stationary, route 3
+Evaluating 24/24: vehicle_stress, moving, route 3
+Training 39 GHz predictor on 36 training trajectories...
+  26952 examples; validation margin 3.63 dB; expiry 160 ms
+Evaluating 1/24: fixed, stationary, route 0
+Evaluating 2/24: fixed, moving, route 0
+Evaluating 3/24: pedestrian, stationary, route 0
+Evaluating 4/24: pedestrian, moving, route 0
+Evaluating 5/24: vehicle_stress, stationary, route 0
+Evaluating 6/24: vehicle_stress, moving, route 0
+Evaluating 7/24: fixed, stationary, route 1
+Evaluating 8/24: fixed, moving, route 1
+Evaluating 9/24: pedestrian, stationary, route 1
+Evaluating 10/24: pedestrian, moving, route 1
+Evaluating 11/24: vehicle_stress, stationary, route 1
+Evaluating 12/24: vehicle_stress, moving, route 1
+Evaluating 13/24: fixed, stationary, route 2
+Evaluating 14/24: fixed, moving, route 2
+Evaluating 15/24: pedestrian, stationary, route 2
+Evaluating 16/24: pedestrian, moving, route 2
+Evaluating 17/24: vehicle_stress, stationary, route 2
+Evaluating 18/24: vehicle_stress, moving, route 2
+Evaluating 19/24: fixed, stationary, route 3
+Evaluating 20/24: fixed, moving, route 3
+Evaluating 21/24: pedestrian, stationary, route 3
+Evaluating 22/24: pedestrian, moving, route 3
+Evaluating 23/24: vehicle_stress, stationary, route 3
+Evaluating 24/24: vehicle_stress, moving, route 3
+
+COMPLETE: saved 9000 trajectory/controller comparisons to /home/ubuntu/6G_Project/FinalFiles/results_sionna/evaluation_all_bands
+Inspect outage, beam loss, and probe counts together; AI improvement is not assumed.

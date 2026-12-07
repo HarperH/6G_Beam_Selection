@@ -1,0 +1,4 @@
+-r requirements-evaluation.txt
+sionna-rt==1.2.1
+mitsuba==3.7.1
+drjit==1.2.0

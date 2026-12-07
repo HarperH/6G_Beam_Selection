@@ -1,0 +1,2766 @@
+Plan: 360 trajectory files; explicit array + diffraction.
+Existing complete files and checkpoints will be resumed.
+[1/360] train/1GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.7s; best gain range -46.4..-46.4 dB
+[2/360] train/3.5GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.5s; best gain range -57.7..-57.7 dB
+[3/360] train/12GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.5s; best gain range -67.7..-67.7 dB
+[4/360] train/28GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.5s; best gain range -76.0..-76.0 dB
+[5/360] train/39GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.5s; best gain range -76.9..-76.9 dB
+[6/360] train/1GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 37.5s; best gain range -48.5..-46.3 dB
+[7/360] train/3.5GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.3s; best gain range -58.1..-55.0 dB
+[8/360] train/12GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 37.2s; best gain range -67.8..-67.6 dB
+[9/360] train/28GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 40.1s; best gain range -76.3..-75.3 dB
+[10/360] train/39GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -77.3..-76.6 dB
+[11/360] train/1GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 162.7s; best gain range -61.6..-44.8 dB
+[12/360] train/3.5GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.4s; best gain range -74.4..-54.4 dB
+[13/360] train/12GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.3s; best gain range -84.8..-65.3 dB
+[14/360] train/28GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.2s; best gain range -92.4..-72.0 dB
+[15/360] train/39GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.2s; best gain range -95.4..-74.8 dB
+[16/360] train/1GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.6s; best gain range -61.5..-44.9 dB
+[17/360] train/3.5GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.1s; best gain range -75.5..-54.4 dB
+[18/360] train/12GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.1s; best gain range -82.3..-65.4 dB
+[19/360] train/28GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.6s; best gain range -90.4..-72.0 dB
+[20/360] train/39GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.9s; best gain range -93.4..-74.0 dB
+[21/360] train/1GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.3s; best gain range -61.3..-45.6 dB
+[22/360] train/3.5GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.3s; best gain range -73.8..-55.0 dB
+[23/360] train/12GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.3s; best gain range -84.0..-65.9 dB
+[24/360] train/28GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.2s; best gain range -91.1..-74.1 dB
+[25/360] train/39GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.2s; best gain range -93.7..-76.2 dB
+[26/360] train/1GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.2s; best gain range -62.0..-45.6 dB
+[27/360] train/3.5GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.3s; best gain range -74.2..-54.9 dB
+[28/360] train/12GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.2s; best gain range -85.2..-65.8 dB
+[29/360] train/28GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.2s; best gain range -92.1..-74.0 dB
+[30/360] train/39GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.2s; best gain range -95.5..-76.2 dB
+[31/360] train/1GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -53.1..-53.1 dB
+[32/360] train/3.5GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -60.0..-60.0 dB
+[33/360] train/12GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -71.5..-71.5 dB
+[34/360] train/28GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -79.2..-79.2 dB
+[35/360] train/39GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -79.5..-79.5 dB
+[36/360] train/1GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -53.1..-46.8 dB
+[37/360] train/3.5GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.1s; best gain range -60.5..-55.4 dB
+[38/360] train/12GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -72.0..-69.8 dB
+[39/360] train/28GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -80.9..-77.2 dB
+[40/360] train/39GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -79.9..-77.2 dB
+[41/360] train/1GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.8s; best gain range -53.0..-47.0 dB
+[42/360] train/3.5GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.2s; best gain range -59.9..-56.3 dB
+[43/360] train/12GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 157.7s; best gain range -73.5..-67.0 dB
+[44/360] train/28GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 156.8s; best gain range -82.2..-73.3 dB
+[45/360] train/39GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 156.8s; best gain range -86.1..-77.4 dB
+[46/360] train/1GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.0s; best gain range -58.4..-47.5 dB
+[47/360] train/3.5GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.8s; best gain range -70.4..-56.3 dB
+[48/360] train/12GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.5s; best gain range -80.7..-67.0 dB
+[49/360] train/28GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.9s; best gain range -88.2..-73.4 dB
+[50/360] train/39GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.9s; best gain range -91.3..-76.7 dB
+[51/360] train/1GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.1s; best gain range -52.7..-47.3 dB
+[52/360] train/3.5GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.0s; best gain range -59.7..-56.8 dB
+[53/360] train/12GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.1s; best gain range -72.8..-67.2 dB
+[54/360] train/28GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.0s; best gain range -80.5..-73.6 dB
+[55/360] train/39GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.1s; best gain range -83.8..-77.5 dB
+[56/360] train/1GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.1s; best gain range -52.8..-47.6 dB
+[57/360] train/3.5GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.1s; best gain range -59.6..-56.2 dB
+[58/360] train/12GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.1s; best gain range -73.3..-67.1 dB
+[59/360] train/28GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.1s; best gain range -80.6..-73.6 dB
+[60/360] train/39GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.0s; best gain range -83.8..-77.3 dB
+[61/360] train/1GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -47.3..-47.3 dB
+[62/360] train/3.5GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -56.4..-56.4 dB
+[63/360] train/12GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -69.2..-69.2 dB
+[64/360] train/28GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -77.1..-77.1 dB
+[65/360] train/39GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -78.3..-78.3 dB
+[66/360] train/1GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -47.8..-46.9 dB
+[67/360] train/3.5GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.1s; best gain range -57.0..-56.3 dB
+[68/360] train/12GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -69.4..-69.0 dB
+[69/360] train/28GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.7s; best gain range -77.2..-76.7 dB
+[70/360] train/39GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.7s; best gain range -78.5..-78.0 dB
+[71/360] train/1GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.9s; best gain range -56.0..-44.2 dB
+[72/360] train/3.5GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.2s; best gain range -65.3..-53.8 dB
+[73/360] train/12GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.1s; best gain range -74.0..-64.9 dB
+[74/360] train/28GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.4s; best gain range -80.1..-74.3 dB
+[75/360] train/39GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.3s; best gain range -84.4..-75.5 dB
+[76/360] train/1GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.1s; best gain range -53.5..-45.5 dB
+[77/360] train/3.5GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.0s; best gain range -62.1..-55.7 dB
+[78/360] train/12GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.0s; best gain range -76.3..-66.1 dB
+[79/360] train/28GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.7s; best gain range -84.0..-72.5 dB
+[80/360] train/39GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.1s; best gain range -86.6..-76.4 dB
+[81/360] train/1GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 8.1s; best gain range -55.7..-44.3 dB
+[82/360] train/3.5GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 8.2s; best gain range -63.7..-55.6 dB
+[83/360] train/12GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 8.2s; best gain range -72.7..-66.1 dB
+[84/360] train/28GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 8.1s; best gain range -79.9..-74.7 dB
+[85/360] train/39GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 8.1s; best gain range -82.9..-75.6 dB
+[86/360] train/1GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 8.1s; best gain range -56.2..-45.5 dB
+[87/360] train/3.5GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 8.2s; best gain range -63.4..-55.4 dB
+[88/360] train/12GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 8.1s; best gain range -72.6..-66.1 dB
+[89/360] train/28GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 8.2s; best gain range -79.5..-74.7 dB
+[90/360] train/39GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 8.1s; best gain range -83.3..-76.1 dB
+[91/360] train/1GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -51.4..-51.4 dB
+[92/360] train/3.5GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -59.3..-59.3 dB
+[93/360] train/12GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -69.5..-69.5 dB
+[94/360] train/28GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -75.1..-75.1 dB
+[95/360] train/39GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -78.1..-78.1 dB
+[96/360] train/1GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -51.5..-48.5 dB
+[97/360] train/3.5GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.2s; best gain range -59.5..-57.3 dB
+[98/360] train/12GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.0s; best gain range -70.9..-68.8 dB
+[99/360] train/28GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -75.1..-73.7 dB
+[100/360] train/39GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -79.7..-77.0 dB
+[101/360] train/1GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 162.9s; best gain range -59.5..-45.1 dB
+[102/360] train/3.5GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.8s; best gain range -71.6..-54.3 dB
+[103/360] train/12GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.9s; best gain range -81.9..-65.9 dB
+[104/360] train/28GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.3s; best gain range -90.1..-71.4 dB
+[105/360] train/39GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.3s; best gain range -92.9..-75.2 dB
+[106/360] train/1GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.2s; best gain range -57.7..-44.7 dB
+[107/360] train/3.5GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.9s; best gain range -68.3..-54.3 dB
+[108/360] train/12GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.2s; best gain range -80.3..-65.9 dB
+[109/360] train/28GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.8s; best gain range -88.2..-71.4 dB
+[110/360] train/39GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.0s; best gain range -91.1..-75.2 dB
+[111/360] train/1GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 8.3s; best gain range -59.5..-45.2 dB
+[112/360] train/3.5GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 8.3s; best gain range -70.5..-54.9 dB
+[113/360] train/12GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 8.3s; best gain range -81.7..-66.7 dB
+[114/360] train/28GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 8.2s; best gain range -88.9..-72.9 dB
+[115/360] train/39GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 8.3s; best gain range -91.8..-76.2 dB
+[116/360] train/1GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 8.3s; best gain range -61.7..-45.1 dB
+[117/360] train/3.5GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 8.4s; best gain range -74.4..-54.9 dB
+[118/360] train/12GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 8.3s; best gain range -84.3..-66.4 dB
+[119/360] train/28GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 8.3s; best gain range -92.4..-73.1 dB
+[120/360] train/39GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 8.3s; best gain range -94.6..-76.4 dB
+[121/360] train/1GHz_fixed_stationary_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -50.3..-50.3 dB
+[122/360] train/3.5GHz_fixed_stationary_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -56.7..-56.7 dB
+[123/360] train/12GHz_fixed_stationary_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -72.3..-72.3 dB
+[124/360] train/28GHz_fixed_stationary_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -75.7..-75.7 dB
+[125/360] train/39GHz_fixed_stationary_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -77.7..-77.7 dB
+[126/360] train/1GHz_fixed_moving_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.3s; best gain range -50.4..-48.1 dB
+[127/360] train/3.5GHz_fixed_moving_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.5s; best gain range -57.5..-56.4 dB
+[128/360] train/12GHz_fixed_moving_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.3s; best gain range -72.4..-70.1 dB
+[129/360] train/28GHz_fixed_moving_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.3s; best gain range -76.1..-73.5 dB
+[130/360] train/39GHz_fixed_moving_r004: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.2s; best gain range -78.1..-77.6 dB
+[131/360] train/1GHz_pedestrian_stationary_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 163.3s; best gain range -52.9..-45.3 dB
+[132/360] train/3.5GHz_pedestrian_stationary_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.8s; best gain range -62.3..-55.4 dB
+[133/360] train/12GHz_pedestrian_stationary_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.3s; best gain range -76.1..-66.0 dB
+[134/360] train/28GHz_pedestrian_stationary_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.4s; best gain range -81.0..-72.1 dB
+[135/360] train/39GHz_pedestrian_stationary_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.9s; best gain range -85.6..-75.4 dB
+[136/360] train/1GHz_pedestrian_moving_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.6s; best gain range -57.4..-44.4 dB
+[137/360] train/3.5GHz_pedestrian_moving_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.5s; best gain range -68.7..-53.5 dB
+[138/360] train/12GHz_pedestrian_moving_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.9s; best gain range -78.7..-64.7 dB
+[139/360] train/28GHz_pedestrian_moving_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.3s; best gain range -86.2..-72.6 dB
+[140/360] train/39GHz_pedestrian_moving_r004: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.6s; best gain range -89.5..-76.2 dB
+[141/360] train/1GHz_vehicle_stress_stationary_r004: 0/23 frames
+  saved in 8.3s; best gain range -52.9..-45.4 dB
+[142/360] train/3.5GHz_vehicle_stress_stationary_r004: 0/23 frames
+  saved in 8.3s; best gain range -61.8..-55.9 dB
+[143/360] train/12GHz_vehicle_stress_stationary_r004: 0/23 frames
+  saved in 8.3s; best gain range -76.0..-66.1 dB
+[144/360] train/28GHz_vehicle_stress_stationary_r004: 0/23 frames
+  saved in 8.2s; best gain range -79.5..-73.6 dB
+[145/360] train/39GHz_vehicle_stress_stationary_r004: 0/23 frames
+  saved in 8.2s; best gain range -82.1..-76.4 dB
+[146/360] train/1GHz_vehicle_stress_moving_r004: 0/23 frames
+  saved in 8.2s; best gain range -52.7..-45.3 dB
+[147/360] train/3.5GHz_vehicle_stress_moving_r004: 0/23 frames
+  saved in 8.3s; best gain range -61.9..-55.9 dB
+[148/360] train/12GHz_vehicle_stress_moving_r004: 0/23 frames
+  saved in 8.2s; best gain range -75.9..-66.1 dB
+[149/360] train/28GHz_vehicle_stress_moving_r004: 0/23 frames
+  saved in 8.2s; best gain range -83.8..-73.6 dB
+[150/360] train/39GHz_vehicle_stress_moving_r004: 0/23 frames
+  saved in 8.2s; best gain range -83.3..-76.4 dB
+[151/360] train/1GHz_fixed_stationary_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -50.2..-50.2 dB
+[152/360] train/3.5GHz_fixed_stationary_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -56.9..-56.9 dB
+[153/360] train/12GHz_fixed_stationary_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -73.6..-73.6 dB
+[154/360] train/28GHz_fixed_stationary_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -79.9..-79.9 dB
+[155/360] train/39GHz_fixed_stationary_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -78.1..-78.1 dB
+[156/360] train/1GHz_fixed_moving_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.0s; best gain range -50.5..-45.7 dB
+[157/360] train/3.5GHz_fixed_moving_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.3s; best gain range -57.4..-56.1 dB
+[158/360] train/12GHz_fixed_moving_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.1s; best gain range -73.8..-68.3 dB
+[159/360] train/28GHz_fixed_moving_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -80.0..-74.9 dB
+[160/360] train/39GHz_fixed_moving_r005: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -78.2..-76.4 dB
+[161/360] train/1GHz_pedestrian_stationary_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 163.5s; best gain range -52.6..-44.6 dB
+[162/360] train/3.5GHz_pedestrian_stationary_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 162.5s; best gain range -62.3..-54.1 dB
+[163/360] train/12GHz_pedestrian_stationary_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.8s; best gain range -73.7..-65.7 dB
+[164/360] train/28GHz_pedestrian_stationary_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.1s; best gain range -82.2..-73.5 dB
+[165/360] train/39GHz_pedestrian_stationary_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.3s; best gain range -84.8..-76.2 dB
+[166/360] train/1GHz_pedestrian_moving_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.2s; best gain range -52.6..-44.1 dB
+[167/360] train/3.5GHz_pedestrian_moving_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.0s; best gain range -60.9..-53.5 dB
+[168/360] train/12GHz_pedestrian_moving_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.7s; best gain range -73.7..-65.8 dB
+[169/360] train/28GHz_pedestrian_moving_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.7s; best gain range -80.5..-72.4 dB
+[170/360] train/39GHz_pedestrian_moving_r005: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.4s; best gain range -83.2..-74.1 dB
+[171/360] train/1GHz_vehicle_stress_stationary_r005: 0/23 frames
+  saved in 8.3s; best gain range -51.3..-44.9 dB
+[172/360] train/3.5GHz_vehicle_stress_stationary_r005: 0/23 frames
+  saved in 8.3s; best gain range -61.2..-55.5 dB
+[173/360] train/12GHz_vehicle_stress_stationary_r005: 0/23 frames
+  saved in 8.2s; best gain range -73.0..-66.4 dB
+[174/360] train/28GHz_vehicle_stress_stationary_r005: 0/23 frames
+  saved in 8.2s; best gain range -81.2..-73.7 dB
+[175/360] train/39GHz_vehicle_stress_stationary_r005: 0/23 frames
+  saved in 8.3s; best gain range -83.9..-76.3 dB
+[176/360] train/1GHz_vehicle_stress_moving_r005: 0/23 frames
+  saved in 8.2s; best gain range -53.0..-45.0 dB
+[177/360] train/3.5GHz_vehicle_stress_moving_r005: 0/23 frames
+  saved in 8.3s; best gain range -62.5..-56.0 dB
+[178/360] train/12GHz_vehicle_stress_moving_r005: 0/23 frames
+  saved in 8.2s; best gain range -75.0..-66.5 dB
+[179/360] train/28GHz_vehicle_stress_moving_r005: 0/23 frames
+  saved in 8.2s; best gain range -81.2..-74.0 dB
+[180/360] train/39GHz_vehicle_stress_moving_r005: 0/23 frames
+  saved in 8.2s; best gain range -85.5..-76.5 dB
+[181/360] validation/1GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -54.2..-54.2 dB
+[182/360] validation/3.5GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -59.0..-59.0 dB
+[183/360] validation/12GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -68.2..-68.2 dB
+[184/360] validation/28GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -72.6..-72.6 dB
+[185/360] validation/39GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -79.3..-79.3 dB
+[186/360] validation/1GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -56.6..-53.0 dB
+[187/360] validation/3.5GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.0s; best gain range -70.4..-59.0 dB
+[188/360] validation/12GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -79.8..-68.2 dB
+[189/360] validation/28GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -87.0..-72.6 dB
+[190/360] validation/39GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.7s; best gain range -89.5..-78.8 dB
+[191/360] validation/1GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 162.9s; best gain range -53.5..-47.1 dB
+[192/360] validation/3.5GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.8s; best gain range -61.2..-56.2 dB
+[193/360] validation/12GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.2s; best gain range -75.9..-66.2 dB
+[194/360] validation/28GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.4s; best gain range -83.8..-72.4 dB
+[195/360] validation/39GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.5s; best gain range -86.2..-76.7 dB
+[196/360] validation/1GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.8s; best gain range -53.6..-47.1 dB
+[197/360] validation/3.5GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.8s; best gain range -61.2..-55.8 dB
+[198/360] validation/12GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.1s; best gain range -74.1..-66.1 dB
+[199/360] validation/28GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.7s; best gain range -83.0..-72.0 dB
+[200/360] validation/39GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.8s; best gain range -85.6..-76.7 dB
+[201/360] validation/1GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.3s; best gain range -53.4..-47.1 dB
+[202/360] validation/3.5GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.3s; best gain range -61.0..-56.6 dB
+[203/360] validation/12GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.3s; best gain range -73.6..-66.4 dB
+[204/360] validation/28GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.2s; best gain range -82.7..-73.9 dB
+[205/360] validation/39GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.2s; best gain range -84.6..-76.7 dB
+[206/360] validation/1GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.2s; best gain range -53.3..-47.5 dB
+[207/360] validation/3.5GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.3s; best gain range -60.9..-57.0 dB
+[208/360] validation/12GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.2s; best gain range -73.7..-66.4 dB
+[209/360] validation/28GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.3s; best gain range -82.7..-74.0 dB
+[210/360] validation/39GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.2s; best gain range -84.6..-76.7 dB
+[211/360] validation/1GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -47.2..-47.2 dB
+[212/360] validation/3.5GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -57.8..-57.8 dB
+[213/360] validation/12GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -67.2..-67.2 dB
+[214/360] validation/28GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -77.2..-77.2 dB
+[215/360] validation/39GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -77.1..-77.1 dB
+[216/360] validation/1GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -49.2..-47.1 dB
+[217/360] validation/3.5GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.0s; best gain range -59.6..-57.8 dB
+[218/360] validation/12GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -68.0..-66.9 dB
+[219/360] validation/28GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -77.6..-76.9 dB
+[220/360] validation/39GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -77.3..-76.9 dB
+[221/360] validation/1GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 163.3s; best gain range -53.5..-47.2 dB
+[222/360] validation/3.5GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.8s; best gain range -61.6..-56.4 dB
+[223/360] validation/12GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.0s; best gain range -76.0..-65.9 dB
+[224/360] validation/28GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.4s; best gain range -83.3..-74.7 dB
+[225/360] validation/39GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.7s; best gain range -86.6..-76.1 dB
+[226/360] validation/1GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.0s; best gain range -54.1..-47.4 dB
+[227/360] validation/3.5GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.5s; best gain range -63.4..-56.3 dB
+[228/360] validation/12GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.2s; best gain range -73.7..-65.5 dB
+[229/360] validation/28GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.4s; best gain range -83.3..-74.6 dB
+[230/360] validation/39GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.7s; best gain range -85.9..-76.7 dB
+[231/360] validation/1GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.3s; best gain range -53.1..-47.3 dB
+[232/360] validation/3.5GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.3s; best gain range -61.5..-56.5 dB
+[233/360] validation/12GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.3s; best gain range -74.5..-66.0 dB
+[234/360] validation/28GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.2s; best gain range -81.5..-74.7 dB
+[235/360] validation/39GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.3s; best gain range -84.7..-76.8 dB
+[236/360] validation/1GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.3s; best gain range -52.7..-47.3 dB
+[237/360] validation/3.5GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.3s; best gain range -61.4..-57.6 dB
+[238/360] validation/12GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.2s; best gain range -74.7..-66.1 dB
+[239/360] validation/28GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.3s; best gain range -82.3..-74.7 dB
+[240/360] validation/39GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.3s; best gain range -84.8..-77.0 dB
+[241/360] test/1GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -48.5..-48.5 dB
+[242/360] test/3.5GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -58.1..-58.1 dB
+[243/360] test/12GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -67.4..-67.4 dB
+[244/360] test/28GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -75.5..-75.5 dB
+[245/360] test/39GHz_fixed_stationary_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -82.4..-82.4 dB
+[246/360] test/1GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.6s; best gain range -49.1..-48.2 dB
+[247/360] test/3.5GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.8s; best gain range -58.2..-58.0 dB
+[248/360] test/12GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.6s; best gain range -67.5..-67.2 dB
+[249/360] test/28GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.6s; best gain range -75.6..-75.3 dB
+[250/360] test/39GHz_fixed_moving_r000: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.6s; best gain range -82.5..-82.3 dB
+[251/360] test/1GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.1s; best gain range -58.7..-47.5 dB
+[252/360] test/3.5GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.3s; best gain range -74.4..-58.0 dB
+[253/360] test/12GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.7s; best gain range -86.6..-66.1 dB
+[254/360] test/28GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.2s; best gain range -93.2..-73.8 dB
+[255/360] test/39GHz_pedestrian_stationary_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.1s; best gain range -95.9..-76.5 dB
+[256/360] test/1GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.3s; best gain range -59.4..-48.2 dB
+[257/360] test/3.5GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.9s; best gain range -70.6..-57.4 dB
+[258/360] test/12GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.5s; best gain range -81.0..-66.9 dB
+[259/360] test/28GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.9s; best gain range -88.6..-73.2 dB
+[260/360] test/39GHz_pedestrian_moving_r000: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.9s; best gain range -91.5..-76.3 dB
+[261/360] test/1GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.1s; best gain range -58.4..-48.2 dB
+[262/360] test/3.5GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.2s; best gain range -74.3..-58.7 dB
+[263/360] test/12GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.2s; best gain range -85.6..-66.6 dB
+[264/360] test/28GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.1s; best gain range -93.0..-74.2 dB
+[265/360] test/39GHz_vehicle_stress_stationary_r000: 0/23 frames
+  saved in 8.1s; best gain range -95.9..-76.5 dB
+[266/360] test/1GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.1s; best gain range -58.5..-48.0 dB
+[267/360] test/3.5GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.2s; best gain range -74.4..-58.4 dB
+[268/360] test/12GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.1s; best gain range -85.4..-66.6 dB
+[269/360] test/28GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.1s; best gain range -95.9..-74.2 dB
+[270/360] test/39GHz_vehicle_stress_moving_r000: 0/23 frames
+  saved in 8.1s; best gain range -98.8..-76.5 dB
+[271/360] test/1GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -50.6..-50.6 dB
+[272/360] test/3.5GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -61.0..-61.0 dB
+[273/360] test/12GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -68.9..-68.9 dB
+[274/360] test/28GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -76.1..-76.1 dB
+[275/360] test/39GHz_fixed_stationary_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -77.3..-77.3 dB
+[276/360] test/1GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.1s; best gain range -50.9..-46.5 dB
+[277/360] test/3.5GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.2s; best gain range -61.3..-54.8 dB
+[278/360] test/12GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.0s; best gain range -69.1..-66.5 dB
+[279/360] test/28GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 35.9s; best gain range -76.1..-74.6 dB
+[280/360] test/39GHz_fixed_moving_r001: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.0s; best gain range -77.5..-77.2 dB
+[281/360] test/1GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.2s; best gain range -53.1..-45.8 dB
+[282/360] test/3.5GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.9s; best gain range -62.4..-55.5 dB
+[283/360] test/12GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.4s; best gain range -74.7..-65.9 dB
+[284/360] test/28GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 157.7s; best gain range -84.1..-73.6 dB
+[285/360] test/39GHz_pedestrian_stationary_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.5s; best gain range -85.9..-76.2 dB
+[286/360] test/1GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.3s; best gain range -62.7..-45.8 dB
+[287/360] test/3.5GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 161.3s; best gain range -75.2..-54.1 dB
+[288/360] test/12GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.4s; best gain range -85.4..-64.3 dB
+[289/360] test/28GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.7s; best gain range -93.6..-73.3 dB
+[290/360] test/39GHz_pedestrian_moving_r001: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.0s; best gain range -96.2..-75.4 dB
+[291/360] test/1GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.1s; best gain range -53.1..-46.3 dB
+[292/360] test/3.5GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.1s; best gain range -61.5..-55.7 dB
+[293/360] test/12GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.1s; best gain range -73.8..-66.1 dB
+[294/360] test/28GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.1s; best gain range -80.5..-74.2 dB
+[295/360] test/39GHz_vehicle_stress_stationary_r001: 0/23 frames
+  saved in 8.1s; best gain range -85.5..-76.8 dB
+[296/360] test/1GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.2s; best gain range -53.1..-45.5 dB
+[297/360] test/3.5GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.3s; best gain range -61.5..-55.5 dB
+[298/360] test/12GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.2s; best gain range -73.9..-66.1 dB
+[299/360] test/28GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.2s; best gain range -80.5..-74.1 dB
+[300/360] test/39GHz_vehicle_stress_moving_r001: 0/23 frames
+  saved in 8.2s; best gain range -85.5..-76.8 dB
+[301/360] test/1GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -52.2..-52.2 dB
+[302/360] test/3.5GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -62.6..-62.6 dB
+[303/360] test/12GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -68.9..-68.9 dB
+[304/360] test/28GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -78.3..-78.3 dB
+[305/360] test/39GHz_fixed_stationary_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -80.2..-80.2 dB
+[306/360] test/1GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.2s; best gain range -52.2..-45.9 dB
+[307/360] test/3.5GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.3s; best gain range -62.8..-56.6 dB
+[308/360] test/12GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.1s; best gain range -69.0..-68.7 dB
+[309/360] test/28GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.0s; best gain range -78.6..-77.4 dB
+[310/360] test/39GHz_fixed_moving_r002: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 36.0s; best gain range -80.3..-76.7 dB
+[311/360] test/1GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.0s; best gain range -63.4..-44.6 dB
+[312/360] test/3.5GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.4s; best gain range -74.5..-53.9 dB
+[313/360] test/12GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.5s; best gain range -84.8..-66.0 dB
+[314/360] test/28GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.1s; best gain range -92.2..-72.7 dB
+[315/360] test/39GHz_pedestrian_stationary_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 158.5s; best gain range -95.6..-75.8 dB
+[316/360] test/1GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 196.3s; best gain range -62.5..-44.6 dB
+[317/360] test/3.5GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 203.5s; best gain range -74.8..-53.8 dB
+[318/360] test/12GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 202.8s; best gain range -85.2..-66.0 dB
+[319/360] test/28GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 201.6s; best gain range -93.0..-72.7 dB
+[320/360] test/39GHz_pedestrian_moving_r002: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 202.0s; best gain range -95.8..-75.8 dB
+[321/360] test/1GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 10.1s; best gain range -61.0..-44.9 dB
+[322/360] test/3.5GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 10.3s; best gain range -73.9..-55.1 dB
+[323/360] test/12GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 10.4s; best gain range -83.7..-66.0 dB
+[324/360] test/28GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 10.3s; best gain range -92.0..-74.2 dB
+[325/360] test/39GHz_vehicle_stress_stationary_r002: 0/23 frames
+  saved in 10.1s; best gain range -94.3..-76.6 dB
+[326/360] test/1GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 10.6s; best gain range -57.7..-45.1 dB
+[327/360] test/3.5GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 10.7s; best gain range -72.4..-55.1 dB
+[328/360] test/12GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 10.7s; best gain range -76.7..-66.0 dB
+[329/360] test/28GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 10.5s; best gain range -84.4..-74.1 dB
+[330/360] test/39GHz_vehicle_stress_moving_r002: 0/23 frames
+  saved in 10.3s; best gain range -92.5..-76.6 dB
+[331/360] test/1GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -53.8..-53.8 dB
+[332/360] test/3.5GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -61.6..-61.6 dB
+[333/360] test/12GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -72.2..-72.2 dB
+[334/360] test/28GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -79.6..-79.6 dB
+[335/360] test/39GHz_fixed_stationary_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 0.4s; best gain range -82.4..-82.4 dB
+[336/360] test/1GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 45.3s; best gain range -57.4..-51.5 dB
+[337/360] test/3.5GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 45.4s; best gain range -65.8..-59.5 dB
+[338/360] test/12GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 42.8s; best gain range -76.5..-69.9 dB
+[339/360] test/28GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 44.5s; best gain range -85.2..-79.3 dB
+[340/360] test/39GHz_fixed_moving_r003: 0/101 frames
+  checkpoint 32/101
+  checkpoint 64/101
+  checkpoint 96/101
+  saved in 44.6s; best gain range -88.8..-76.6 dB
+[341/360] test/1GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 196.3s; best gain range -53.3..-45.6 dB
+[342/360] test/3.5GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 195.3s; best gain range -61.7..-55.6 dB
+[343/360] test/12GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 168.6s; best gain range -75.1..-66.0 dB
+[344/360] test/28GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 157.1s; best gain range -84.8..-73.4 dB
+[345/360] test/39GHz_pedestrian_stationary_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 157.4s; best gain range -86.8..-75.8 dB
+[346/360] test/1GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.4s; best gain range -59.1..-45.0 dB
+[347/360] test/3.5GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 160.0s; best gain range -70.6..-54.3 dB
+[348/360] test/12GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 159.6s; best gain range -81.9..-65.2 dB
+[349/360] test/28GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 163.5s; best gain range -88.9..-71.5 dB
+[350/360] test/39GHz_pedestrian_moving_r003: 0/448 frames
+  checkpoint 32/448
+  checkpoint 64/448
+  checkpoint 96/448
+  checkpoint 128/448
+  checkpoint 160/448
+  checkpoint 192/448
+  checkpoint 224/448
+  checkpoint 256/448
+  checkpoint 288/448
+  checkpoint 320/448
+  checkpoint 352/448
+  checkpoint 384/448
+  checkpoint 416/448
+  checkpoint 448/448
+  saved in 166.5s; best gain range -91.8..-75.0 dB
+[351/360] test/1GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 8.4s; best gain range -52.4..-46.3 dB
+[352/360] test/3.5GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 8.3s; best gain range -61.1..-55.8 dB
+[353/360] test/12GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 8.5s; best gain range -74.7..-66.6 dB
+[354/360] test/28GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 9.7s; best gain range -82.8..-73.8 dB
+[355/360] test/39GHz_vehicle_stress_stationary_r003: 0/23 frames
+  saved in 9.7s; best gain range -85.4..-76.2 dB
+[356/360] test/1GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 8.8s; best gain range -52.3..-45.9 dB
+[357/360] test/3.5GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 9.8s; best gain range -62.1..-55.6 dB
+[358/360] test/12GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 10.0s; best gain range -74.6..-66.7 dB
+[359/360] test/28GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 9.9s; best gain range -82.8..-73.5 dB
+[360/360] test/39GHz_vehicle_stress_moving_r003: 0/23 frames
+  saved in 10.1s; best gain range -85.4..-76.1 dB
+
+COMPLETE: 360 trajectory files in /home/ubuntu/6G_Project/FinalFiles/results_sionna/dataset_all_bands
+This invocation: 62640 new solves in 22712.0s
+Mean solver time: 0.362s

@@ -1,0 +1,59 @@
+{
+  "note": "Standalone explanatory strings and docstrings removed before comparing ASTs. Original calculations are unchanged; source-byte hashes differ.",
+  "files": [
+    {
+      "file": "check_beam_evaluation.py",
+      "original_sha256": "48dd32a688e1ed252744f87ab39a5668a159ecbc095663607e234c827ab2e973",
+      "commented_sha256": "31d1078bb5852754438f27682d153317e13216b3c73c713c5be4528e063527a2",
+      "executable_ast_equal_ignoring_explanatory_strings": true
+    },
+    {
+      "file": "check_warehouse_physics.py",
+      "original_sha256": "d5fa768db1ea5bc6519eda30a319c1328462f7d8896bb90ad17b167c2961c84b",
+      "commented_sha256": "9d664e3216de67c50dfda32f65197b1c8029d937621d5b76ef086c0b65ef4da3",
+      "executable_ast_equal_ignoring_explanatory_strings": true
+    },
+    {
+      "file": "evaluate_beam_controllers.py",
+      "original_sha256": "aa6f4b0f177e6294e21cac6f87f52f0a5705923da537ecea701766e0d0244a4c",
+      "commented_sha256": "58975eb576d9f53e193f657c1da73e7a0f8204e784f8f5696a531a533e970bfa",
+      "executable_ast_equal_ignoring_explanatory_strings": true
+    },
+    {
+      "file": "generate_beam_dataset.py",
+      "original_sha256": "4037376adc9c70b715e96a1c9ec923a56aa4b875bd28b070c4521d7fa5d048b7",
+      "commented_sha256": "f89ce7f39fa1410bfc1df36703d22f823bc18890963b9d09ac38c6118f4bf41c",
+      "executable_ast_equal_ignoring_explanatory_strings": true
+    },
+    {
+      "file": "original_pilot/analyze_results.py",
+      "original_sha256": "9f0498a09f6cff0edb9f4267a0dee8d67a6c68ca06afedcfc0e99e55c8f48001",
+      "commented_sha256": "2d9e58640e808c1b1f3e95d3de31bd428e5d5a2e617bcf380c8f008fed294e33",
+      "executable_ast_equal_ignoring_explanatory_strings": true
+    },
+    {
+      "file": "original_pilot/make_demo.py",
+      "original_sha256": "78161308be3515315f2a6fc741b1a6eb7a285a13c09389d15a7c553862b89a48",
+      "commented_sha256": "e88be80234bf276d44cb4125a969ede3ce216296b914e2910dbd3cbb3ea46147",
+      "executable_ast_equal_ignoring_explanatory_strings": true
+    },
+    {
+      "file": "original_pilot/make_guide_pdf.py",
+      "original_sha256": "71965b3477003f9ad9a24366e3d01c1e1fa4a171916999f09edee3eac63e45c5",
+      "commented_sha256": "ff6805b45e5c94bf62dd661a50c79a391ad22e38f34c77481dd901cf5b40f45b",
+      "executable_ast_equal_ignoring_explanatory_strings": true
+    },
+    {
+      "file": "original_pilot/run_experiment.py",
+      "original_sha256": "0322c5e29ec3c0018c5c54cc55b28e6f31a003f37c2728b41a8ed0c507495520",
+      "commented_sha256": "63729c22ad092f43c93615d37678939b613f2893cb20226dcc253715b097c9f2",
+      "executable_ast_equal_ignoring_explanatory_strings": true
+    },
+    {
+      "file": "warehouse_sionna_pilot.py",
+      "original_sha256": "af00ae37f3013592a498c5f1eaff114eae843866cae359c32c15a260e2087e06",
+      "commented_sha256": "1c11b23c90573cf651c94a4863087e90a5cf8b997dcdff3b76b5681f280ea150",
+      "executable_ast_equal_ignoring_explanatory_strings": true
+    }
+  ]
+}
