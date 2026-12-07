@@ -13,6 +13,7 @@ The testing uses Sionna RT at 1, 3.5, 12, 28, and 39 GHz, with fixed, pedestrian
 Results that have already been generated can be found in  /results_sionna/evaluation_all_bands
 
 | File | Description |
+| --- | --- |
 | `<band>GHz_resource_tradeoff.png` | Outage versus mean beam measurements at 80 ms observation age. Lower and farther left is better. |
 | `<band>GHz_outage_vs_delay.png` | Outage versus environmental observation age. Fixed-budget methods use K=3. |
 | `example_test_trajectory.png` | Selected-beam SNR over one held-out walking route with a moving obstacle at 39 GHz. |
